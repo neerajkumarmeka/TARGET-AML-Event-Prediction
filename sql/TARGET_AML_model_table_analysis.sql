@@ -3,8 +3,9 @@
    -----------------------------------------------------------------------------
    Project : Predicting a first event within 2 years (730 days) of diagnosis
              in pediatric AML.
-             Model 1 = age, sex, race, ethnicity
+             Model 1 = age, recorded sex, WBC, marrow blasts, peripheral blood blasts   
              Model 2 = Model 1 + FLT3-ITD, NPM1, CEBPA, t(8;21), inv(16)
+             Race and ethnicity are descriptive only in the final analysis.
    Database: I501_Fall2026_rshirad_group04_db (MariaDB 10.11, phpMyAdmin)
    Author  : Shivani Goel, Neeraj Kumar Meka, Srujini Dantuluri
 
