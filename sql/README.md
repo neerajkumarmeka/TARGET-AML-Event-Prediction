@@ -3,7 +3,6 @@
 ## Script and authorship
 
 `TARGET_AML_model_table_analysis.sql` was authored by Shivani Goel, Neeraj Kumar Meka, Srujini Dantuluri.
-The original author credit is retained.
 
 ## Purpose
 
