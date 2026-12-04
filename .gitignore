@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local patient-level data
+data/
+raw_data/
+local_data/
+aml_model*.csv
+clinical.csv
+follow_up*.csv
+results/patient_split.csv
+
+# Database credentials
+.env
+.env.*
+pwdfile*
+*credentials*
+*.zip
