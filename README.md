@@ -77,11 +77,24 @@ within TARGET.
 
 ## Running the project
 
-Run the database-connected analysis on the university Jupyter server.
-GitHub Codespaces does not automatically connect to that database.
+The primary course workflow uses phpMyAdmin/MySQL for data storage
+and preparation, followed by Python analysis on the university
+Jupyter server.
 
-Follow the [reproduction guide](docs/reproducibility.md).
-Patient-level files and database credentials are not included.
+The notebook defaults to DATA_SOURCE = "mysql".
+
+A fresh university MySQL execution reproduced six saved result
+files within relative and absolute numeric tolerances of 1e-12.
+The repository notebook contains that completed execution.
+
+CSV mode is available for supplementary reproduction using a local
+model-table export. A separate CSV-mode run also reproduced the results.
+
+Patient-level files and database credentials are not included
+in public commits.
+
+See the [reproduction guide](docs/reproducibility.md) and
+[validation record](docs/validation.md).
 
 ## Attribution
 

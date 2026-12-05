@@ -36,19 +36,32 @@ Patient-level data are not bundled in this repository.
 
 ## Run the notebook
 
-1. Place the repository on the university Jupyter server.
-2. Confirm that the required source database and aml_model_table exist.
-3. Open notebooks/AML_Project.ipynb.
-4. Check the database name in the connection cell.
-5. Enter your own MySQL username and password when prompted.
-6. Run the cells in order.
+### Option A: University MySQL database
 
-The notebook uses localhost for MySQL. This refers to the machine
-running the notebook, so the same connection will not work in
-Codespaces unless a suitable local database is separately configured.
+1. Open notebooks/AML_Project.ipynb on the university Jupyter server.
+2. Set DATA_SOURCE = "mysql" in the first code cell.
+3. Confirm the database name and that aml_model_table exists.
+4. Select a Python environment containing mysqlclient and the
+   analysis dependencies.
+5. Restart the kernel and run all cells in order.
+6. Enter your own database credentials when prompted.
 
-The final export cells save aggregate results in results/ and
-figures in figures/. Existing output files may be overwritten.
+The localhost connection refers to the machine running the notebook.
+It does not automatically connect Codespaces to the university server.
+
+### Option B: Local CSV export
+
+1. Place the final export at local_data/aml_model_table.csv.
+2. Use Python 3.12.3 with the analysis dependencies and ipykernel.
+3. Select that environment as the notebook kernel.
+4. Set DATA_SOURCE = "csv" in the first code cell.
+5. Restart the kernel and run all cells in order.
+
+The local_data folder is ignored by Git.
+Patient-level files are not included in public commits.
+
+Export cells save results in results/ and figures in figures/.
+Existing files may be overwritten.
 
 ## Reproduction settings
 
@@ -63,16 +76,28 @@ figures in figures/. Existing output files may be overwritten.
 Reproduction checks should retain these settings rather than change
 the seed or model configuration to obtain more favorable results.
 
-## Saved notebook outputs
+## Saved notebook outputs and validation
 
-Saved model outputs originate from the course-server analysis.
-Historical error outputs were removed from the connection cell
-during repository preparation.
+The repository notebook contains a completed execution on the
+university Jupyter server, reading aml_model_table directly from MySQL.
 
-Removing saved errors does not repair the original environment.
-A fresh ordered run is needed to verify execution on another system.
-Do not change shared university packages without checking the cause
-of any installation or compatibility error.
+The notebook was restarted and all analysis cells were run in order.
+Six regenerated result files matched the saved originals within
+relative and absolute numeric tolerances of 1e-12.
+
+A separate CSV-mode execution in Codespaces also reproduced those
+six result files. This was supplementary verification, not a
+replacement for the course-required database workflow.
+
+The original environment record is results/software_versions.csv.
+The supplementary CSV environment is recorded separately in
+results/reproduction_software_versions.csv.
+
+See [the validation record](validation.md) for details.
+
+The raw-source SQL workflow was not rebuilt during these checks.
+Successful execution against an existing model table does not
+verify reconstruction from the original source files.
 
 ## Public repository contents
 
