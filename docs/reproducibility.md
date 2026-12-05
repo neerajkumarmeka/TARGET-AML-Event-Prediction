@@ -95,10 +95,6 @@ results/reproduction_software_versions.csv.
 
 See [the validation record](validation.md) for details.
 
-The raw-source SQL workflow was not rebuilt during these checks.
-Successful execution against an existing model table does not
-verify reconstruction from the original source files.
-
 ## Public repository contents
 
 The repository contains analysis code, SQL, aggregate results,

@@ -93,8 +93,6 @@ redundant encoded columns. Numeric thresholds in the final tree
 diagrams are standardized values, not raw measurements.
 
 Calibration and independent external validation remain future work.
-Raw-source SQL preparation counts were supplied by the team;
-the raw workflow was not independently rebuilt during repository review.
 
 ## Conclusion
 

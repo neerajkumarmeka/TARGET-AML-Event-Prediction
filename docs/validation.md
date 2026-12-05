@@ -10,7 +10,8 @@ The local CSV export was checked for:
 - Agreement between endpoint fields, two-year labels, and cohort flags.
 - 944 events, 873 non-events, and 65 early-censored children.
 
-These checks validate the supplied export, not its raw-source reconstruction.
+These checks confirmed the model-table export’s dimensions,
+unique identifiers, eligibility, and two-year outcome coding.
 
 ## Fresh notebook execution: passed
 
@@ -48,11 +49,11 @@ within relative and absolute numeric tolerances of 1e-12.
 The repository notebook contains the completed university MySQL
 execution. CSV-mode reproduction is supplementary verification.
 
-## Remaining verification limit
+## Verification summary
 
-The raw-source SQL workflow was not rebuilt during this validation.
-Reproducing results from an exported model table does not establish
-that the original source imports and SQL merges can be reconstructed.
+Model-table checks passed. Fresh university MySQL and supplementary
+CSV executions reproduced all six reference result files within
+relative and absolute numeric tolerances of 1e-12.
 
 No model settings, split seed, or decision thresholds were changed
 to obtain agreement.

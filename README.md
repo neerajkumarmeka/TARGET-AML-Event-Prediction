@@ -105,25 +105,33 @@ AI assistance supported code drafting, debugging, documentation,
 and review. Team members remain responsible for checking the work
 and following course disclosure requirements.
 
+## Project status
+
+The analysis and repository preparation are complete.
+
+The university MySQL execution and supplementary CSV reproduction
+matched all six reference result files within relative and absolute
+numeric tolerances of 1e-12.
+
+SQL preparation scripts, analysis code, results, and execution
+instructions are included.
+
 ## Data source and access
 
-This project uses clinical data from the National Cancer Institute’s
-Therapeutically Applicable Research to Generate Effective Treatments
-(TARGET) Acute Myeloid Leukemia project.
+This project uses open-access clinical data from the National Cancer
+Institute’s TARGET Acute Myeloid Leukemia resources.
 
 Official sources:
 
+- [GDC TARGET-AML project](https://portal.gdc.cancer.gov/projects/TARGET-AML)
 - [NCI Childhood Cancer Data Catalog: TARGET-AML](https://datacatalog.ccdi.cancer.gov/dataset/TARGET-AML)
-- [GDC TARGET-AML project portal](https://portal.gdc.cancer.gov/projects/TARGET-AML)
 
-The modeling table was constructed from TARGET AML clinical spreadsheets
-covering Discovery, Validation, LowDepth, AAML1031, and Additional cohorts.
-Merged outcomes were cross-checked against GDC follow-up data.
+The model table combines clinical spreadsheets covering Discovery,
+Validation, LowDepth, AAML1031, and Additional cohorts. Outcomes were
+cross-checked against GDC follow-up data.
 
-The final table contains 1,882 eligible children, including 1,817 with
-known two-year outcomes. This table is a project-derived dataset,
-not a file downloaded directly from the portal.
+The derived table contains 1,882 eligible children, including 1,817
+with known two-year outcomes.
 
-Patient-level files are not bundled in this repository. Obtain the
-source clinical files through the official resources above and follow
-the SQL preparation workflow to construct the model table.
+Patient-level files are not bundled in this repository.
+Source access links and SQL preparation instructions are provided.

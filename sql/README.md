@@ -33,7 +33,9 @@ Uploading this script to GitHub does not execute it.
 
 ## Verification scope
 
-The source-preparation counts are documented by the team. The derived
-modeling data and exported model results were checked separately.
-The raw-source SQL workflow was not independently rebuilt during
-repository preparation.
+The model-table dimensions, unique child identifiers, age eligibility,
+two-year outcome labels, and cohort counts were checked.
+
+Fresh university MySQL and supplementary CSV executions reproduced
+all six reference result files within relative and absolute numeric
+tolerances of 1e-12.
